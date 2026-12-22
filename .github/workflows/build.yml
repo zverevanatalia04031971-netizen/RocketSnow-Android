@@ -21,7 +21,7 @@ jobs:
       - name: Extract project ZIP
         run: |
           mkdir project
-          unzip RocketSnow-Android-Project.zip-1 -d project
+          unzip "RocketSnow-Android-Project-1.zip" -d project
 
       - name: Setup Java
         uses: actions/setup-java@v4
